@@ -7,4 +7,4 @@
 - 🛠️ I use **Python, Java, C++, JavaScript, SQL, PyTorch, React, and Node.js**
 - ☁️ Working with **Azure, Databricks, Docker, Kubernetes, and Delta Lake**
 - 🌱 Currently learning more about **cloud data engineering and machine learning**
-- 📫 Connect with me on [LinkedIn](YOUR_LINKEDIN_URL)
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/ashwin-ajit-555b8727a/)
